@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "amnyam.plaguev2.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftUserAccessor",
+    "ScreenWidgetInvoker"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
